@@ -1,0 +1,6 @@
+{
+  "name": "Orbit",
+  "description": "A fast, modern Android web browser with multi-tab management, private browsing, bookmarks, history, find-in-page, desktop site mode, and customizable search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
